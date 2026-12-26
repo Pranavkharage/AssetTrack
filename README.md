@@ -262,5 +262,6 @@ AssetTrack is deployed on Render, with TiDB Cloud used as its relational databas
 
 B.E. Computer Engineering | Java Full-Stack Developer
 
+- Portfolio: https://pranavkharage.netlify.app/
 - GitHub: https://github.com/Pranavkharage
 - LinkedIn: https://linkedin.com/in/pranav-kharage-824354258/
